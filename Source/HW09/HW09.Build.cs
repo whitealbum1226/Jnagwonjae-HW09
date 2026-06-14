@@ -8,7 +8,20 @@ public class HW09 : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput" });
+		PublicDependencyModuleNames.AddRange(new string[]
+		{
+			"Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput",
+
+			// 멀티플레이
+			"NetCore",
+
+			// 위젯
+			"UMG",
+
+			// Slate 스타일
+			"Slate",
+			"SlateCore",
+		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
 
